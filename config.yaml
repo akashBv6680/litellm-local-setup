@@ -1,0 +1,32 @@
+# LiteLLM Configuration for Local Ollama Setup
+# This config runs 100% locally - no API keys needed!
+
+model_list:
+  # Llama 3.2 - Fast and efficient
+  - model_name: "llama3.2"
+    litellm_params:
+      model: "ollama/llama3.2"
+      api_base: "http://localhost:11434"
+  
+  # Mistral 7B - Great for reasoning
+  - model_name: "mistral"
+    litellm_params:
+      model: "ollama/mistral"
+      api_base: "http://localhost:11434"
+  
+  # Phi-3 - Small but powerful
+  - model_name: "phi3"
+    litellm_params:
+      model: "ollama/phi3"
+      api_base: "http://localhost:11434"
+  
+  # CodeLlama - Best for coding tasks
+  - model_name: "codellama"
+    litellm_params:
+      model: "ollama/codellama"
+      api_base: "http://localhost:11434"
+
+# General settings
+general_settings:
+  master_key: "local-no-auth-needed"  # Dummy key for local use
+  database_url: "sqlite:///litellm.db"  # Local SQLite database
